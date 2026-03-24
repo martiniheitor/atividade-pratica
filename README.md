@@ -50,7 +50,7 @@ O sistema é composto por dois microsserviços:
 
 ---
 
-## 🧪 Testando a API
+## Testando a API
 
 Após os serviços estarem ativos, a comunicação pode ser testada via Browser, Postman ou Insomnia nos seguintes endereços:
 
