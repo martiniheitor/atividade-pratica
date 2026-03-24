@@ -1,0 +1,13 @@
+version: '3.8'
+services:
+  catalogo-service:
+    build: ./catalogo-service
+    ports:
+      - "9001:8001"
+  
+  biblioteca-service:
+    build: ./biblioteca-service
+    ports:
+      - "9002:8002" 
+    depends_on:
+      - catalogo-service
